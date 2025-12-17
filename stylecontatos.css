@@ -1,0 +1,54 @@
+form {
+    width: 900px;
+    margin: auto 20rem auto 21rem;
+}
+
+fieldset {
+    border: 2px solid #fff;
+    margin: 20px;
+}
+
+fieldset #sexo {
+        width: 200px;
+        font: 1vw verdana;
+
+}
+
+legend {
+    color: #cf7004;
+    font: 1rem verdana;
+    font-weight: 800;
+}
+
+p {
+    color: #fff;
+    font: 1vw verdana;
+    font-weight: bold;
+}
+
+input.btn {
+    background-color: rgb(252, 252, 252);
+    color: #000000;
+    padding: 7px;
+    margin: 5px;
+    font: 1.3vw verdana;
+    border: none;
+}
+
+input.btn:hover {
+    background-color: #cf7004;
+    color: rgb(253, 253, 253);
+}
+
+
+fieldset#usuario {
+    background: url("img/usuario.png") no-repeat 95% 95%;
+}
+
+fieldset#endereco {
+    background: url("img/pin.png") no-repeat 95% 95%;
+}
+
+fieldset#mensagem {
+    background: url("img/mensagem.png") no-repeat 95% 95%;
+}
